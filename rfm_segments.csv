@@ -1,0 +1,11 @@
+customer_id,Recency,Frequency,Monetary,Segment
+1,47,2,13000.0,Medium
+2,22,2,8700.0,Medium
+3,52,2,19500.0,Medium
+4,17,2,14500.0,Medium
+5,31,2,24000.0,High
+6,78,1,4000.0,Low
+7,37,1,5500.0,Low
+8,63,1,7000.0,Low
+9,57,1,11000.0,Medium
+10,68,1,3800.0,Low
